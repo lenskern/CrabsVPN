@@ -11,6 +11,8 @@ Latest APK: [Releases](https://github.com/lenskern/CrabsVPN/releases)
 3. Allow installation from this source if Android asks
 4. Install and open CrabsVPN
 
+The app checks [update.json](https://github.com/lenskern/CrabsVPN/blob/main/update.json) on launch. If `versionCode` is higher than the installed build, CrabsVPN offers the update.
+
 ## Support
 
 - Telegram: https://t.me/lenskern
