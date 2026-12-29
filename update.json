@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.0/CrabsVPN.apk",
-  "changelog": "First public release with in-app updates."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.1/CrabsVPN.apk",
+  "changelog": "Исправлено: приложение закрывалось сразу после запуска."
 }
