@@ -1,6 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.7/CrabsVPN.apk",
-  "changelog": "Add Lime accent."
+  "versionCode": 11,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.8/CrabsVPN.apk",
+  "sha256": "384d27f8cddbd3cc9d28d013f189d6a9b3ef6760fd2e92fda1de35e91012eec5",
+  "changelog": "Faster parallel APK download."
 }
