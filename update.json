@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
+  "versionCode": 4,
   "versionName": "1.2",
   "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.2/CrabsVPN.apk",
-  "changelog": "Кнопка Switch server в уведомлении VPN — переключение на следующий профиль без входа в приложение."
+  "changelog": "Switch server в уведомлении VPN. Полоска прогресса при загрузке обновления."
 }
