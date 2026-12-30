@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
+  "versionCode": 5,
   "versionName": "1.2",
   "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.2/CrabsVPN.apk",
-  "changelog": "Switch server в уведомлении VPN. Полоска прогресса при загрузке обновления."
+  "changelog": "Switch server в уведомлении VPN. Прогресс загрузки обновления. Исправления установки обновления."
 }
