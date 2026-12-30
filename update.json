@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.4/CrabsVPN.apk",
-  "changelog": "Быстрая загрузка обновления и живой прогресс вместо зависания на 0%."
+  "versionCode": 8,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.5/CrabsVPN.apk",
+  "changelog": "Исправлено падение на главном экране. Быстрая загрузка обновления и живой прогресс."
 }
