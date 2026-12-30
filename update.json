@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.8/CrabsVPN.apk",
-  "sha256": "384d27f8cddbd3cc9d28d013f189d6a9b3ef6760fd2e92fda1de35e91012eec5",
-  "changelog": "Faster parallel APK download."
+  "versionCode": 12,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.9/CrabsVPN.apk",
+  "sha256": "f1b8bdc1f459ac927d97743dcc30bef2a911ca602d23593a13e224bcbfd70fd1",
+  "changelog": "Home timer blur reveal."
 }
