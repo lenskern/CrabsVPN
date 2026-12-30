@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.6/CrabsVPN.apk",
-  "changelog": "Исправлено падение после обновления. Проверка обновлений больше не берёт устаревший update.json. Загрузка APK показывает живой прогресс."
+  "versionCode": 10,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.7/CrabsVPN.apk",
+  "changelog": "Add Lime accent."
 }

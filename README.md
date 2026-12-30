@@ -4,7 +4,7 @@ Android VPN client.
 
 ## Download
 
-Latest APK: [CrabsVPN 1.6](https://github.com/lenskern/CrabsVPN/releases/download/v1.6/CrabsVPN.apk)
+Latest APK: [CrabsVPN 1.7](https://github.com/lenskern/CrabsVPN/releases/download/v1.7/CrabsVPN.apk)
 
 All versions: [Releases](https://github.com/lenskern/CrabsVPN/releases)
 
