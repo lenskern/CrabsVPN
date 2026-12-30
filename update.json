@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.1/CrabsVPN.apk",
-  "changelog": "Исправлено: приложение закрывалось сразу после запуска."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/lenskern/CrabsVPN/releases/download/v1.2/CrabsVPN.apk",
+  "changelog": "Кнопка Switch server в уведомлении VPN — переключение на следующий профиль без входа в приложение."
 }
